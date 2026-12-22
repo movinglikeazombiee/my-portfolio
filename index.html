@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My portfolio</title>
+<meta name="description" content="Two online shops: a patisserie and an electrical store, each in six languages.">
+<link rel="icon" href="srez/icon.svg">
+<style>
+@font-face { font-family: Condensed; src: url(srez/fonts/condensed-latin.woff2); font-weight: 700 900; font-display: swap; }
+@font-face { font-family: Sans; src: url(srez/fonts/sans-latin.woff2); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: Tektur; src: url(rubilnik/fonts/tektur-latin.woff2); font-weight: 400 900; font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100svh; display: grid; grid-template-rows: auto 1fr; font: 400 18px/1.5 Sans, system-ui, sans-serif; color: #16382b; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; padding: 14px clamp(18px, 4vw, 56px); }
+header h1 { font-size: 20px; line-height: 1.2; font-weight: 700; }
+.langs { display: flex; gap: 2px; margin-inline: -10px; }
+.langs button { min-width: 44px; height: 44px; border: 0; background: none; color: inherit; font: 700 16px/1 Sans, sans-serif; cursor: pointer; border-bottom: 3px solid transparent; }
+.langs button:hover { color: #cf1b48; }
+.langs [aria-pressed=true] { border-color: #cf1b48; }
+main { display: grid; grid-template-columns: 1fr 1fr; }
+.site { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start; min-height: 560px; padding: clamp(24px, 4vw, 56px); text-decoration: none; color: inherit; }
+.site h2 { font-size: clamp(60px, 8.6vw, 148px); line-height: .9; text-transform: uppercase; font-weight: 900; }
+.site p { max-width: 24em; margin-top: 14px; }
+.go { position: relative; z-index: 1; margin-top: auto; padding: 17px 28px; font-weight: 700; line-height: 1.2; transition: background-color .25s, color .25s; }
+.site img { position: absolute; transition: transform .9s cubic-bezier(.2, .8, .2, 1), filter .35s; }
+:focus-visible { outline: 3px solid #cf1b48; outline-offset: -6px; }
+.srez { background: #e5eee0; }
+.srez h2 { font-family: Condensed, Impact, sans-serif; }
+.srez .go { background: #cf1b48; color: #fff; border-radius: 10px; }
+.srez img { width: min(64%, 74vh); right: -9%; bottom: -12%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; box-shadow: -16px 22px 40px rgb(22 56 43 / .25); }
+.rub { background: #12182b; color: #fff; transition: background-color .35s, color .35s; }
+.rub h2 { font-family: Tektur, "Arial Black", sans-serif; font-size: clamp(44px, 6vw, 104px); line-height: 1.1; }
+.rub .go { background: #ffc21f; color: #12182b; clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px); }
+.rub img { height: min(66%, 74vh); right: 2%; bottom: -5%; filter: brightness(.55); }
+.rub:focus-visible { outline-color: #ffc21f; }
+@media (hover: hover) {
+  .srez:hover img { transform: rotate(-24deg) scale(1.04); }
+  .srez:hover .go { background: #a81239; }
+  .rub:hover { background: #ffc21f; color: #12182b; }
+  .rub:hover .go { background: #12182b; color: #fff; }
+  .rub:hover img { filter: none; }
+}
+@media (hover: none) { .rub img { filter: none; } }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } .site { min-height: 440px; } .srez img { width: 270px; } .rub img { height: 285px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } .srez:hover img { transform: none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1 data-t="title">My portfolio</h1>
+  <div class="langs" role="group" aria-label="Language"></div>
+</header>
+<main>
+  <a class="site srez" href="srez/en/index.html" data-site="srez">
+    <h2>Srez</h2>
+    <p data-t="srez">Patisserie: cakes and desserts with delivery, custom orders and a basket.</p>
+    <span class="go" data-t="go">Open the site</span>
+    <img src="srez/cut/cake-top.jpg" alt="">
+  </a>
+  <a class="site rub" href="rubilnik/en/index.html" data-site="rubilnik">
+    <h2>Rubilnik</h2>
+    <p data-t="rub">Electrical shop: catalogue, cable calculator and distribution board builder.</p>
+    <span class="go" data-t="go">Open the site</span>
+    <img src="rubilnik/cut/edison-big.png" alt="">
+  </a>
+</main>
+<script>
+const T = {
+  en: { name: "English", title: "My portfolio", go: "Open the site", srez: "Patisserie: cakes and desserts with delivery, custom orders and a basket.", rub: "Electrical shop: catalogue, cable calculator and distribution board builder." },
+  de: { name: "Deutsch", title: "Mein Portfolio", go: "Website öffnen", srez: "Konditorei: Torten und Desserts mit Lieferung, Sonderanfertigung und Warenkorb.", rub: "Elektrofachgeschäft: Katalog, Kabelrechner und Verteilerplaner." },
+  fr: { name: "Français", title: "Mon portfolio", go: "Ouvrir le site", srez: "Pâtisserie : gâteaux et desserts livrés, commandes sur mesure et panier.", rub: "Matériel électrique : catalogue, calcul de câble et tableau en ligne." },
+  es: { name: "Español", title: "Mi portfolio", go: "Abrir el sitio", srez: "Pastelería: tartas y postres a domicilio, encargos a medida y carrito.", rub: "Material eléctrico: catálogo, cálculo de cable y configurador de cuadros." },
+  it: { name: "Italiano", title: "Il mio portfolio", go: "Apri il sito", srez: "Pasticceria: torte e dolci a domicilio, ordini su misura e carrello.", rub: "Materiale elettrico: catalogo, calcolo del cavo e configuratore del quadro." },
+  pl: { name: "Polski", title: "Moje portfolio", go: "Otwórz stronę", srez: "Cukiernia: torty i desery z dostawą, zamówienia indywidualne i koszyk.", rub: "Sklep elektryczny: katalog, kalkulator kabli i konfigurator rozdzielnicy." }
+};
+const box = document.querySelector(".langs");
+function show(l, save) {
+  if (save) try { localStorage.setItem("lang", l); } catch {}
+  document.documentElement.lang = l;
+  document.title = T[l].title;
+  document.querySelectorAll("[data-t]").forEach((e) => { e.textContent = T[l][e.dataset.t]; });
+  document.querySelectorAll("[data-site]").forEach((a) => { a.href = a.dataset.site + "/" + l + "/index.html"; });
+  box.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.lang === l));
+}
+for (const l in T) {
+  const b = document.createElement("button");
+  b.type = "button"; b.lang = l; b.textContent = l.toUpperCase(); b.setAttribute("aria-label", T[l].name);
+  b.onclick = () => show(l, true);
+  box.append(b);
+}
+let saved = null;
+try { saved = localStorage.getItem("lang"); } catch {}
+show([saved, ...(navigator.languages || [])].map((x) => String(x || "").slice(0, 2)).find((x) => T[x]) || "en");
+</script>
+</body>
+</html>

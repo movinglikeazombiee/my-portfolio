@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Torte su misura | Pasticceria Srez</title>
+<meta name="description" content="Descrivete la festa, vi proponiamo torta e prezzo.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="custom">
+<header id="header"></header>
+<main id="main">
+<div class="title"><div class="wrap"><nav class="crumbs" aria-label="Percorso"><a href="index.html">Home</a><span>Torta su misura</span></nav><h1 data-split>Torta su misura</h1><p class="lead">Descrivete la festa. Vi faremo una proposta e il prezzo prima di iniziare.</p></div><div class="pies-hold" data-pies="6x4"></div><img class="float" data-speed="0.4" src="../cut/rasp-1.png" alt="" style="width:clamp(60px,8vw,120px);right:9%;top:38%"><img class="float" data-speed="0.25" src="../cut/mint-3.png" alt="" style="width:clamp(44px,5vw,78px);right:22%;top:16%"></div>
+<div class="wrap inner"><div class="two">
+  <form class="sheet" id="request" novalidate>
+    <fieldset class="block"><legend>Festa</legend>
+      <div class="field"><label for="event">Occasione</label><select id="event" name="event" aria-describedby="event-err"><option value="">Scegliete</option><option>Compleanno</option><option>Festa per bambini</option><option>Matrimonio</option><option>Anniversario</option><option>Evento aziendale</option><option>Altro</option></select><p class="err" id="event-err"></p></div>
+      <div class="field"><label for="guests">Numero di ospiti</label><input id="guests" name="guests" type="number" min="1" max="300" inputmode="numeric" aria-describedby="guests-err"><p class="err" id="guests-err"></p></div>
+      <div class="field"><label for="date">Data</label><input id="date" name="date" type="date" aria-describedby="date-err date-hint"><p class="err" id="date-err"></p><p class="hint" id="date-hint"></p></div>
+      <div class="field full"><label for="comment">Come la immaginate</label><textarea id="comment" name="comment" maxlength="1000" placeholder="Colore, gusto, scritta, allergie"></textarea></div></fieldset>
+    <fieldset class="block"><legend>Contatti</legend>
+      <div class="field"><label for="name">Nome</label><input id="name" name="name" autocomplete="name" aria-describedby="name-err"><p class="err" id="name-err"></p></div>
+      <div class="field"><label for="phone">Telefono</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 123-45-67" aria-describedby="phone-err"><p class="err" id="phone-err"></p></div></fieldset>
+    <div><button class="btn" type="submit">Invia richiesta</button><p class="err" id="send-err" role="alert"></p></div>
+  </form>
+  <aside><img src="../photos/party.jpg" alt="Torta con colature rosa, zuccherini e ciliegie" style="border-radius:18px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 65%"><p class="muted" style="margin-top:16px">Non volete aspettare? Le torte per le feste sono <a class="link" href="catalog.html?cat=cakes">nel catalogo</a>.</p></aside>
+</div></div>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

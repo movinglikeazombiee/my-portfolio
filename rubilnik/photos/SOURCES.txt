@@ -1,0 +1,48 @@
+﻿Wikimedia Commons. Фон у снимков из папки cut убран.
+
+breaker-1p  |  Circuit breaker BA63 EKF.jpg  |  Alexceo  |  CC0  |  https://commons.wikimedia.org/wiki/File:Circuit_breaker_BA63_EKF.jpg
+breaker-big  |  885555054 w640 h640 avtomaticheskij-vyklyuchatel-ekf.jpg  |  Ezodil  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:885555054_w640_h640_avtomaticheskij-vyklyuchatel-ekf.jpg
+breaker-2p  |  Circuit breaker 2 pole on DIN rail.JPG  |  Kae  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Circuit_breaker_2_pole_on_DIN_rail.JPG
+breaker-3p  |  ESM1-63.jpg  |  Редактор1511  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:ESM1-63.jpg
+rcd-2p  |  Residual current device 2pole.jpg  |  Jimbob82 (at en.wikipedia.org)  |  Public domain  |  https://commons.wikimedia.org/wiki/File:Residual_current_device_2pole.jpg
+rcbo  |  Schneider Electric A9D31620.JPG  |  Dmitry G  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Schneider_Electric_A9D31620.JPG
+afdd  |  Diferencial rearmable.jpg  |  Mcapdevila  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Diferencial_rearmable.jpg
+din-socket  |  Moeller Z-SD 230.JPG  |  Dmitry G  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Moeller_Z-SD_230.JPG
+socket-double  |  Plug sockets (cropped).jpg  |  Melsj  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:Plug_sockets_(cropped).jpg
+socket-quad  |  Four-piece Schuko socket.jpg  |  Santeri Viinamäki  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:Four-piece_Schuko_socket.jpg
+socket-ip  |  Bauteile Aufputzdose.JPG  |  Erik Taanman  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Bauteile_Aufputzdose.JPG
+switch-brass  |  Aurum 1KL ZL 1.jpg  |  Porcelánové retro vypínače a retro zásuvky  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:Aurum_1KL_ZL_1.jpg
+switch-2  |  ABB Tango switch double.jpg  |  KarelZOauh  |  CC0  |  https://commons.wikimedia.org/wiki/File:ABB_Tango_switch_double.jpg
+switch-1  |  ABB Tango switch.jpg  |  KarelZOauh  |  CC0  |  https://commons.wikimedia.org/wiki/File:ABB_Tango_switch.jpg
+strip  |  Meißen (DerHexer) 2010-10-17 041.jpg  |  DerHexer, Wikimedia Commons  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Mei%C3%9Fen_(DerHexer)_2010-10-17_041.jpg
+reel  |  Kabeltrommel ip97.jpg  |  Florian Schäffer (Diskussion) 18:04, 2. Jun. 2012 (CEST)  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Kabeltrommel_ip97.jpg
+adapter  |  Mehrfachsteckdose (smial).jpg  |  User Smial on de.wikipedia  |  CC BY-SA 2.0 de  |  https://commons.wikimedia.org/wiki/File:Mehrfachsteckdose_(smial).jpg
+smart-plug  |  Smart-plug.jpg  |  TBWABusted  |  CC BY 2.0  |  https://commons.wikimedia.org/wiki/File:Smart-plug.jpg
+meter  |  21N287 01.png  |  Hikari Ferramentas (HK Ferramentas Importação e Exportação Ltda.)  |  CC BY 4.0  |  https://commons.wikimedia.org/wiki/File:21N287_01.png
+meter-kit  |  Digital Multimeter.jpg  |  oomlout  |  CC BY-SA 2.0  |  https://commons.wikimedia.org/wiki/File:Digital_Multimeter.jpg
+stripper  |  Abisolierzange.jpg  |  Stefan  |  Public domain  |  https://commons.wikimedia.org/wiki/File:Abisolierzange.jpg
+combi  |  TriCut Z14106-170.JPG  |  Dmitry G  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:TriCut_Z14106-170.JPG
+crimper  |  Beta 1602.jpg  |  Carnby  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:Beta_1602.jpg
+driver-set  |  Seven screwdrivers 20170522.jpg  |  Santeri Viinamäki  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:Seven_screwdrivers_20170522.jpg
+driver-sl  |  Centroinstrument 842-100.JPG  |  Dmitry G  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Centroinstrument_842-100.JPG
+driver-bit  |  Bit screwdriver.jpg  |  Jiří Sedláček  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:Bit_screwdriver.jpg
+tester  |  Kenden Driver.JPG  |  Haragayato  |  CC BY-SA 2.5  |  https://commons.wikimedia.org/wiki/File:Kenden_Driver.JPG
+lamp-heat  |  Verbatim LED light bulb.jpg  |  Jiří Sedláček  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:Verbatim_LED_light_bulb.jpg
+lamp-edison  |  Ampoule - 2016 02.jpg  |  Jonathan Queutois  |  CC0  |  https://commons.wikimedia.org/wiki/File:Ampoule_-_2016_02.jpg
+wall-light  |  CHARTRES SARLAM.jpg  |  Mvanheems  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:CHARTRES_SARLAM.jpg
+spot  |  ECCOLite.jpg  |  Aditya.jain3645  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:ECCOLite.jpg
+edison-big  |  Ampoule et filament à Alchimie3.0 à Rillieux-la-Pape (octobre 2021).jpg  |  Benoît Prieur  |  CC0  |  https://commons.wikimedia.org/wiki/File:Ampoule_et_filament_%C3%A0_Alchimie3.0_%C3%A0_Rillieux-la-Pape_(octobre_2021).jpg
+panel-row  |  MCB Circuit breakers for DIN rail.jpg  |  Santeri Viinamäki  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:MCB_Circuit_breakers_for_DIN_rail.jpg
+led-strip  |  LED strip on reel.jpg  |  Andrey Gvrv  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:LED_strip_on_reel.jpg
+kitchen  |  Sufit oświetlony taśmą LED 6000K.jpg  |  MickelPL  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:Sufit_o%C5%9Bwietlony_ta%C5%9Bm%C4%85_LED_6000K.jpg
+thermo  |  Bc105 thermostat front view.png  |  Ayla Yang  |  CC0  |  https://commons.wikimedia.org/wiki/File:Bc105_thermostat_front_view.png
+thermo-w  |  BC103 thermostat front view.png  |  Ayla Yang  |  CC0  |  https://commons.wikimedia.org/wiki/File:BC103_thermostat_front_view.png
+clamp  |  Lüsterklemme Ansicht Schrauben.jpg  |  VSchagow  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:L%C3%BCsterklemme_Ansicht_Schrauben.jpg
+clamp-use  |  Screw terminal with crimped wire.jpg  |  Simon A. Eugster  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Screw_terminal_with_crimped_wire.jpg
+living  |  CITIB-LOEWE.jpg  |  Jan Prucha  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:CITIB-LOEWE.jpg
+junction  |  002 2012 03 08 Stromerzeugung und Transport.jpg  |  Friedrich Haag  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:002_2012_03_08_Stromerzeugung_und_Transport.jpg
+panel-box  |  20210526 IMG 8959.jpg  |  David290  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:20210526_IMG_8959.jpg
+cable-nym  |  NYM cable and clones.JPG  |  BPK  |  CC0  |  https://commons.wikimedia.org/wiki/File:NYM_cable_and_clones.JPG
+wago  |  Wago 221-413 splicing connector with stranded wire white.jpg  |  Lucasbosch  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:Wago_221-413_splicing_connector_with_stranded_wire_white.jpg
+motion  |  PIR Sensor Visonic Next+MCW.jpg  |  Geom  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:PIR_Sensor_Visonic_Next%2BMCW.jpg
+track  |  Lampa liniowa LED.jpg  |  MickelPL  |  CC BY-SA 4.0  |  https://commons.wikimedia.org/wiki/File:Lampa_liniowa_LED.jpg

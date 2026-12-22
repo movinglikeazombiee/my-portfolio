@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calcolo sezione cavo e interruttore | Rubilnik</title>
+<meta name="description" content="Sezione in rame e taglia dell’interruttore in base a potenza, lunghezza e posa.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="calc">
+<header id="header"></header>
+<main id="main">
+<section class="wrap head"><h1>Calcolo cavo</h1><p class="lead">Indicate cosa collegate e come passa la linea. Mostriamo sezione, interruttore e caduta di tensione.</p></section>
+<section class="wrap body">
+  <div class="calc">
+    <form id="calc-form">
+      <fieldset class="group"><legend>Cosa collegate</legend><div class="chips"><label class="chip"><input type="radio" name="line" value="light"><span>Illuminazione</span></label><label class="chip"><input type="radio" name="line" value="socket"><span>Prese</span></label><label class="chip"><input type="radio" name="line" value="stove" checked><span>Piano cottura</span></label><label class="chip"><input type="radio" name="line" value="single"><span>Apparecchio singolo</span></label></div></fieldset>
+      <label class="range"><span>Potenza <output id="kw-out"></output></span><input name="kw" type="range" min="0.5" max="30" step="0.5" value="7"></label>
+      <label class="range"><span>Lunghezza linea <output id="len-out"></output></span><input name="len" type="range" min="1" max="150" step="1" value="15"></label>
+      <fieldset class="group"><legend>Rete</legend><div class="chips"><label class="chip"><input type="radio" name="phases" value="1" checked><span>230 V, monofase</span></label><label class="chip"><input type="radio" name="phases" value="3"><span>400 V, trifase</span></label></div></fieldset>
+      <fieldset class="group"><legend>Tipo di posa</legend><div class="chips"><label class="chip"><input type="radio" name="way" value="C" checked><span>A parete o sotto intonaco</span></label><label class="chip"><input type="radio" name="way" value="B2"><span>In tubo o canalina</span></label><label class="chip"><input type="radio" name="way" value="A2"><span>In tubo in parete isolata</span></label></div></fieldset>
+      <fieldset class="group"><legend>Temperatura attorno al cavo</legend><div class="chips"><label class="chip"><input type="radio" name="temp" value="25"><span>fino a 25 °C</span></label><label class="chip"><input type="radio" name="temp" value="30" checked><span>30 °C</span></label><label class="chip"><input type="radio" name="temp" value="35"><span>35 °C</span></label><label class="chip"><input type="radio" name="temp" value="40"><span>40 °C</span></label><label class="chip"><input type="radio" name="temp" value="45"><span>45 °C</span></label></div></fieldset>
+    </form>
+    <div class="result dark"><div class="core" id="core"></div><div id="answer" aria-live="polite"></div></div>
+  </div>
+  <div class="note"><b>Calcolo indicativo.</b> Non sostituisce un progetto né un elettricista: non considera cavi raggruppati, correnti di spunto e corto circuito a fine linea. Decide un professionista che ha visto l’impianto.</div>
+  <h2 class="sub">Come calcoliamo</h2>
+  <div class="how"><p>Corrente: potenza divisa per tensione e fattore di potenza, 1 per il piano cottura e 0,95 per il resto. In trifase anche per √3.</p><p>Interruttore: la prima taglia non inferiore alla corrente calcolata. Massimo 10 A per le luci e 16 A per le prese.</p><p>Cavo: la portata corretta per temperatura non deve essere inferiore alla taglia. Tabelle B.52.2, B.52.4 e B.52.14 della IEC 60364-5-52, rame con isolamento in PVC.</p><p>Caduta di tensione: allegato G della stessa norma, massimo 3% per le luci e 5% per il resto. Sezioni minime usate: luci 1,5 mm², prese 2,5 mm², piano cottura 6 mm². Le norme nazionali possono essere più severe.</p></div>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/calc-page.js"></script>
+</body>
+</html>

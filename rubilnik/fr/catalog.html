@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catalogue | Rubilnik</title>
+<meta name="description" content="Matériel électrique avec filtres par courant, section, indice de protection et plus.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="catalog">
+<header id="header"></header>
+<main id="main">
+<section class="wrap head"><h1 id="title">Catalogue</h1><p class="lead" id="intro"></p><nav class="sections" id="tiles" aria-label="Rubriques"></nav></section>
+<section class="wrap body shop">
+  <aside><button class="btn small ghost filter-btn" id="filter-btn" aria-expanded="false" aria-controls="filters">Filtres</button>
+    <form class="filters" id="filters" aria-label="Filtres"><div id="facets"></div><button type="button" class="link" id="reset" data-reset hidden>Réinitialiser</button></form></aside>
+  <div>
+    <div class="shop-top"><p id="found" role="status"></p><label>Trier par <select id="sort"><option value="popular">populaires</option><option value="cheap">prix croissant</option><option value="dear">prix décroissant</option><option value="name">nom</option></select></label></div>
+    <div class="grid two" id="list"></div><div class="empty" id="none" hidden></div>
+  </div>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>

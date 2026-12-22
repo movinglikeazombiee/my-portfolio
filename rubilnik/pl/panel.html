@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rozdzielnica online | Rubilnik</title>
+<meta name="description" content="Zaznacz odbiorniki i otrzymaj wyłączniki, RCD i obudowę z ceną.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="panel">
+<header id="header"></header>
+<main id="main">
+<section class="wrap head"><h1>Rozdzielnica</h1><p class="lead">Zaznacz, ile obwodów ma mieć jednofazowa rozdzielnica 230 V. Aparaty ustawią się na szynie, a zestaw od razu dodasz do koszyka.</p></section>
+<section class="wrap body build">
+  <div>
+    <fieldset class="group" id="mains"><legend>Wyłącznik główny, według mocy umownej</legend><div class="chips"><label class="chip"><input type="radio" name="main" value="25"><span>25 A, do 5,7 kW</span></label><label class="chip"><input type="radio" name="main" value="32"><span>32 A, do 7,4 kW</span></label><label class="chip"><input type="radio" name="main" value="40" checked><span>40 A, do 9,2 kW</span></label><label class="chip"><input type="radio" name="main" value="50"><span>50 A, do 11,5 kW</span></label><label class="chip"><input type="radio" name="main" value="63"><span>63 A, do 14,5 kW</span></label></div></fieldset>
+    <div class="loads" id="loads"></div>
+  </div>
+  <aside><div class="rail-box" id="rails" aria-hidden="true"></div><div id="panel-sum" style="margin-top:18px" aria-live="polite"></div><p class="err" id="panel-warn"></p><button class="btn" id="buy-panel" style="width:100%;margin-top:18px">Zestaw do koszyka</button>
+  <div class="note"><b>Zestaw wstępny.</b> Schemat zatwierdza elektryk: sprawdzi prąd zwarcia, selektywność, uziemienie, kabel zasilający i przepisy krajowe. Prace w rozdzielnicy tylko po wyłączeniu napięcia.</div></aside>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/panel.js"></script>
+</body>
+</html>

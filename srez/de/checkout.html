@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kasse | Konditorei Srez</title>
+<meta name="description" content="Termin, Lieferung und Zahlung.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="checkout">
+<header id="header"></header>
+<main id="main">
+<div class="title"><div class="wrap"><nav class="crumbs" aria-label="Brotkrumen"><a href="index.html">Startseite</a><span>Kasse</span></nav><h1 data-split>Kasse</h1><p class="lead">Zahlung bei Erhalt.</p></div><div class="pies-hold" data-pies="6x4"></div></div>
+<div class="wrap inner">
+  <div class="empty" id="none" hidden><p class="lead">Ihr Warenkorb ist leer, es gibt noch nichts zu bestellen.</p><a class="btn" href="catalog.html">Zum Sortiment</a></div>
+  <div class="two" id="both">
+  <form class="sheet" id="order" novalidate>
+    <fieldset class="block"><legend>Kontakt</legend>
+      <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" aria-describedby="name-err"><p class="err" id="name-err"></p></div>
+      <div class="field"><label for="phone">Telefon</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 123-45-67" aria-describedby="phone-err"><p class="err" id="phone-err"></p></div></fieldset>
+    <fieldset class="block"><legend>Lieferung oder Abholung</legend>
+      <div class="opts full" role="radiogroup" aria-label="Art der Übergabe">
+        <label class="opt"><input type="radio" name="way" value="delivery" checked><span><b>Lieferung</b><small id="way-price"></small></span></label>
+        <label class="opt"><input type="radio" name="way" value="pickup"><span><b>Abholung</b><small>kostenlos</small></span></label></div>
+      <div class="field full" id="address-box"><label for="address">Adresse</label><input id="address" name="address" autocomplete="street-address" placeholder="Straße, Hausnummer, Wohnung" aria-describedby="address-err"><p class="err" id="address-err"></p></div>
+      <div class="opts full" id="pickup-box" hidden role="radiogroup" aria-label="Konditorei"><div class="opts full" id="shops" style="grid-column:1/-1"></div></div>
+      <div class="field"><label for="date">Datum</label><input id="date" name="date" type="date" aria-describedby="date-err date-hint"><p class="err" id="date-err"></p><p class="hint" id="date-hint"></p></div>
+      <div class="field"><label for="slot">Uhrzeit</label><select id="slot" name="slot"></select></div></fieldset>
+    <fieldset class="block"><legend>Zahlung</legend>
+      <div class="opts full" role="radiogroup" aria-label="Zahlungsart">
+        <label class="opt"><input type="radio" name="pay" value="card" checked><span><b>Mit Karte</b><small>bei Erhalt</small></span></label>
+        <label class="opt"><input type="radio" name="pay" value="cash"><span><b>Bar</b><small>bei Erhalt</small></span></label></div>
+      <div class="field full"><label for="comment">Kommentar, falls nötig</label><textarea id="comment" name="comment" maxlength="500" placeholder="Klingel, Etage, Wünsche"></textarea></div></fieldset>
+    <div><button class="btn" type="submit">Bestellung aufgeben</button><p class="err" id="send-err" role="alert"></p></div>
+  </form>
+  <aside class="sum" id="sum" aria-live="polite"></aside></div>
+</div>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Checkout | Rubilnik</title>
+<meta name="description" content="Delivery, pickup and payment.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="checkout">
+<header id="header"></header>
+<main id="main">
+<section class="wrap head body"><h1>Checkout</h1>
+  <div class="empty" id="none" hidden><h2>Your basket is empty</h2><p>Add products and the order form will appear here.</p><a class="btn" href="catalog.html">Open catalogue</a></div>
+  <div class="two-col" id="both" style="margin-top:34px">
+    <form class="form" id="order" novalidate>
+      <h2>Who receives it</h2>
+      <div class="pair"><div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" aria-describedby="name-err"><p class="err" id="name-err"></p></div>
+      <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 900 123-45-67" aria-describedby="phone-err"><p class="err" id="phone-err"></p></div></div>
+      <h2>How to receive it</h2>
+      <fieldset class="opts" aria-label="How you receive it"><label class="opt"><input type="radio" name="way" value="delivery" checked><span><b>Delivery</b><small id="way-price"></small></span></label><label class="opt"><input type="radio" name="way" value="pickup"><span><b>Pickup</b><small>Free</small></span></label></fieldset>
+      <div class="field" id="address-box"><label for="address">Address</label><input id="address" name="address" autocomplete="street-address" placeholder="Street, house, flat" aria-describedby="address-err"><p class="err" id="address-err"></p></div>
+      <fieldset class="opts" id="pickup-box" aria-label="Pick up from" hidden><div class="opts" id="shops" style="margin:0"></div></fieldset>
+      <div class="pair"><div class="field"><label for="date">Date</label><input id="date" name="date" type="date" aria-describedby="date-err date-hint"><p class="err" id="date-err"></p><p class="hint" id="date-hint"></p></div>
+      <div class="field"><label for="slot">Time</label><select id="slot" name="slot"></select></div></div>
+      <h2>How to pay</h2>
+      <fieldset class="opts" aria-label="Payment"><label class="opt"><input type="radio" name="pay" value="card" checked><span><b>By card</b><small>On receipt</small></span></label><label class="opt"><input type="radio" name="pay" value="cash"><span><b>In cash</b><small>On receipt</small></span></label><label class="opt"><input type="radio" name="pay" value="invoice"><span><b>By invoice</b><small>For companies</small></span></label></fieldset>
+      <div class="pair" id="company-box" hidden><div class="field"><label for="company">Company</label><input id="company" name="company" autocomplete="organization" aria-describedby="company-err"><p class="err" id="company-err"></p></div>
+      <div class="field"><label for="inn">VAT number</label><input id="inn" name="inn" autocapitalize="characters" maxlength="16" aria-describedby="inn-err"><p class="err" id="inn-err"></p></div></div>
+      <div class="field"><label for="comment">Comment</label><textarea id="comment" name="comment" placeholder="Entrance, floor, how to cut the cable"></textarea></div>
+      <button class="btn" type="submit">Send order</button><p class="err" id="send-err" role="alert"></p>
+    </form>
+    <aside class="sum" id="sum"></aside>
+  </div>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>
