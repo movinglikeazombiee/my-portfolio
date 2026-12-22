@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeste, citrus cocktail bar</title>
+<meta name="description" content="Cocktails built around fresh citrus. See the drinks, pick one by taste and book a table.">
+<meta name="theme-color" content="#0d4a34">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="index">
+<div class="veil" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="index.html">Zeste</a>
+  <nav id="nav" aria-label="Zeste"><a href="menu.html">Drinks</a><a href="bar.html">The bar</a><a href="contact.html">Find us</a></nav>
+  <div class="lang"><button type="button" class="lang-btn" aria-expanded="false" aria-controls="langs" aria-label="Language: English">EN</button><ul id="langs"><li><a href="../en/index.html" lang="en" data-lang="en" aria-current="true"><i></i>English</a></li><li><a href="../de/index.html" lang="de" data-lang="de"><i></i>Deutsch</a></li><li><a href="../fr/index.html" lang="fr" data-lang="fr"><i></i>Français</a></li><li><a href="../es/index.html" lang="es" data-lang="es"><i></i>Español</a></li><li><a href="../it/index.html" lang="it" data-lang="it"><i></i>Italiano</a></li><li><a href="../pl/index.html" lang="pl" data-lang="pl"><i></i>Polski</a></li></ul></div>
+  <a class="btn sun top-book" href="book.html">Book a table<b class="n" hidden></b></a>
+  <button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i></button>
+</header>
+<main id="main">
+<section class="hero" data-ink="d">
+  <h1><span class="hero-word" data-fit="94,74">Night</span><span class="hero-sub">freshly squeezed</span></h1>
+  <img class="fruit f1" src="../cut/orange.webp" alt="" width="600" height="600"><img class="fruit f2" src="../cut/grapefruit.webp" alt="" width="600" height="600"><img class="fruit f3" src="../cut/lemon.webp" alt="" width="600" height="600"><img class="fruit f4" src="../cut/lime.webp" alt="" width="600" height="600">
+  <div class="hero-glass clip" aria-hidden="true"><img class="rim" src="../cut/rim.webp" alt="" width="2120" height="1440"></div>
+  <div class="hero-foot"><p>Citrus is cut when you order, never before. Open Tuesday to Sunday from six.</p><div class="btns"><a class="btn sun" href="menu.html">See the drinks</a><a class="btn ghost" href="book.html">Book a table</a></div></div>
+</section>
+<section class="pour" data-ink="d">
+  <div class="pin">
+    <div class="step" data-step="1"><h2 data-fit="92,56">Ice</h2><p>Big, clear and slow to melt. The drink stays cold and does not turn to water.</p></div><div class="step" data-step="2"><h2 data-fit="92,56">Orange</h2><p>Cut a minute ago. The oil in the peel is where the aroma lives.</p></div><div class="step" data-step="3"><h2 data-fit="92,56">Fizz</h2><p>Poured last and slowly, so the bubbles reach your table.</p></div>
+    <div class="pour-glass clip" aria-hidden="true"></div>
+    <canvas class="wave" aria-hidden="true"></canvas>
+  </div>
+</section>
+<section class="rail" data-ink="l">
+  <div class="pin">
+    <div class="rail-head"><h2><span class="w"><span>Tonight</span></span> <span class="w"><span>at</span></span> <span class="w"><span>the</span></span> <span class="w"><span>bar</span></span></h2><p>Fourteen drinks, three of them without alcohol.</p><div class="arrows"><button type="button" data-r="-1" aria-label="Back"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5.500l6.500 6.500-6.500 6.500"/></svg></button><button type="button" data-r="1" aria-label="Forward"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5.500l6.500 6.500-6.500 6.500"/></svg></button></div></div>
+    <div class="track" tabindex="0" role="group" aria-label="Tonight at the bar"><div class="track-in" id="rail"></div></div>
+  </div>
+</section>
+<section class="dial" data-ink="l">
+  <h2><span class="w"><span>What</span></span> <span class="w"><span>are</span></span> <span class="w"><span>you</span></span> <span class="w"><span>in</span></span> <span class="w"><span>the</span></span> <span class="w"><span>mood</span></span> <span class="w"><span>for?</span></span></h2>
+  <div class="dial-wheel" role="slider" tabindex="0" aria-label="What are you in the mood for?" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1"><img src="../cut/orange.webp" alt="" draggable="false" width="602" height="602"><div class="dial-names"><button type="button" tabindex="-1" data-i="0" style="--i:0">Fresh</button><button type="button" tabindex="-1" data-i="1" style="--i:1">Sour</button><button type="button" tabindex="-1" data-i="2" style="--i:2">Bitter</button><button type="button" tabindex="-1" data-i="3" style="--i:3">Fruity</button><button type="button" tabindex="-1" data-i="4" style="--i:4">Strong</button><button type="button" tabindex="-1" data-i="5" style="--i:5">Smoky</button><button type="button" tabindex="-1" data-i="6" style="--i:6">Coffee</button><button type="button" tabindex="-1" data-i="7" style="--i:7">No alcohol</button></div></div>
+  <p class="dial-hint">Turn the orange</p>
+  <div class="dial-out" aria-live="polite"></div>
+</section>
+<section class="lens" data-ink="l">
+  <div class="pin">
+    <h2 class="lens-a"><span class="w"><span>Sit</span></span> <span class="w"><span>where</span></span> <span class="w"><span>it</span></span> <span class="w"><span>happens</span></span></h2>
+    <div class="lens-pic"><img src="../photos/bartender.webp" alt="" width="1800" height="1200"></div>
+    <img class="fruit l1" src="../cut/lemon.webp" alt="" width="600" height="600"><img class="fruit l2" src="../cut/lime.webp" alt="" width="600" height="600">
+    <div class="lens-b"><p>The counter is the best seat in the house. Ask what went into the glass and we will tell you.</p><a class="btn sun" href="bar.html">About the bar</a></div>
+  </div>
+</section>
+<section class="places" data-ink="d">
+  <h2><span class="w"><span>Three</span></span> <span class="w"><span>corners,</span></span> <span class="w"><span>one</span></span> <span class="w"><span>bar</span></span></h2>
+  <div class="places-row"><a href="book.html?place=counter"><img src="../photos/counter.webp" alt="" loading="lazy"><span><b>Counter</b><small>Close to the shaker, good for one or two</small></span></a><a href="book.html?place=booth"><img src="../photos/booth.webp" alt="" loading="lazy"><span><b>Booth</b><small>Yellow leather, low light, up to five</small></span></a><a href="book.html?place=garden"><img src="../photos/gardenroom.webp" alt="" loading="lazy"><span><b>Winter garden</b><small>Under the plants, up to eight</small></span></a></div>
+</section></main>
+<footer class="foot" data-ink="d">
+  <video src="../video/smoke.mp4" poster="../video/smoke.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <p class="foot-word" data-fit="92,52" aria-hidden="true">Cheers</p>
+  <div class="foot-row"><div><h2>Opening hours</h2><p id="fh"></p></div><div><h2>Find us</h2><p>7 Lantern Street<br><a href="tel:+00000000000">+00 000 000 000</a></p></div><div class="foot-links"><a href="menu.html">Drinks</a><a href="book.html">Book a table</a><a href="credits.html">Photo credits</a></div></div>
+  <p class="foot-note">We serve alcohol to adults only. Please drink responsibly. Demonstration site. The bar, prices and contacts are invented.</p>
+</footer>
+<div id="toast" role="status"></div>
+<script src="js/strings.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/pages.js"></script>
+</body>
+</html>

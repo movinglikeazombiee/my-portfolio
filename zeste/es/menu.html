@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La carta | Zeste</title>
+<meta name="description" content="Todos los cócteles de Zeste con ingredientes, intensidad y precios.">
+<meta name="theme-color" content="#0d4a34">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="menu">
+<div class="veil" aria-hidden="true"></div>
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="top">
+  <a class="logo" href="index.html">Zeste</a>
+  <nav id="nav" aria-label="Zeste"><a href="menu.html" aria-current="page">Carta</a><a href="bar.html">El bar</a><a href="contact.html">Dónde estamos</a></nav>
+  <div class="lang"><button type="button" class="lang-btn" aria-expanded="false" aria-controls="langs" aria-label="Idioma: Español">ES</button><ul id="langs"><li><a href="../en/menu.html" lang="en" data-lang="en"><i></i>English</a></li><li><a href="../de/menu.html" lang="de" data-lang="de"><i></i>Deutsch</a></li><li><a href="../fr/menu.html" lang="fr" data-lang="fr"><i></i>Français</a></li><li><a href="../es/menu.html" lang="es" data-lang="es" aria-current="true"><i></i>Español</a></li><li><a href="../it/menu.html" lang="it" data-lang="it"><i></i>Italiano</a></li><li><a href="../pl/menu.html" lang="pl" data-lang="pl"><i></i>Polski</a></li></ul></div>
+  <a class="btn sun top-book" href="book.html">Reservar<b class="n" hidden></b></a>
+  <button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menú"><i></i></button>
+</header>
+<main id="main">
+<section class="list" data-ink="d">
+  <h1 data-fit="70,40">La carta</h1><img class="fruit m1" src="../cut/grapefruit.webp" alt="" width="600" height="600">
+  <fieldset class="chips"><legend>Sabor</legend><label><input type="radio" name="t" value="" checked><span>Todos</span></label><label><input type="radio" name="t" value="fresh"><span>Fresco</span></label><label><input type="radio" name="t" value="sour"><span>Ácido</span></label><label><input type="radio" name="t" value="bitter"><span>Amargo</span></label><label><input type="radio" name="t" value="fruity"><span>Afrutado</span></label><label><input type="radio" name="t" value="strong"><span>Fuerte</span></label><label><input type="radio" name="t" value="smoky"><span>Ahumado</span></label><label><input type="radio" name="t" value="coffee"><span>Café</span></label><label><input type="radio" name="t" value="zero"><span>Sin alcohol</span></label></fieldset>
+  <ul id="list"></ul>
+  <div class="peek" aria-hidden="true"></div>
+</section></main>
+<footer class="foot" data-ink="d">
+  <video src="../video/smoke.mp4" poster="../video/smoke.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <p class="foot-word" data-fit="92,52" aria-hidden="true">Salud</p>
+  <div class="foot-row"><div><h2>Horario</h2><p id="fh"></p></div><div><h2>Dónde estamos</h2><p>7 Lantern Street<br><a href="tel:+00000000000">+00 000 000 000</a></p></div><div class="foot-links"><a href="menu.html">Carta</a><a href="book.html">Reservar</a><a href="credits.html">Créditos de las fotos</a></div></div>
+  <p class="foot-note">Solo servimos alcohol a adultos. Bebe con responsabilidad. Sitio de demostración. El bar, los precios y los contactos son inventados.</p>
+</footer>
+<div id="toast" role="status"></div>
+<script src="js/strings.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/pages.js"></script>
+</body>
+</html>

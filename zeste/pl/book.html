@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twój stolik | Zeste</title>
+<meta name="description" content="Zarezerwuj miejsce przy barze, w loży lub w ogrodzie zimowym.">
+<meta name="theme-color" content="#0d4a34">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="book">
+<div class="veil" aria-hidden="true"></div>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="top">
+  <a class="logo" href="index.html">Zeste</a>
+  <nav id="nav" aria-label="Zeste"><a href="menu.html">Drinki</a><a href="bar.html">Bar</a><a href="contact.html">Kontakt</a></nav>
+  <div class="lang"><button type="button" class="lang-btn" aria-expanded="false" aria-controls="langs" aria-label="Język: Polski">PL</button><ul id="langs"><li><a href="../en/book.html" lang="en" data-lang="en"><i></i>English</a></li><li><a href="../de/book.html" lang="de" data-lang="de"><i></i>Deutsch</a></li><li><a href="../fr/book.html" lang="fr" data-lang="fr"><i></i>Français</a></li><li><a href="../es/book.html" lang="es" data-lang="es"><i></i>Español</a></li><li><a href="../it/book.html" lang="it" data-lang="it"><i></i>Italiano</a></li><li><a href="../pl/book.html" lang="pl" data-lang="pl" aria-current="true"><i></i>Polski</a></li></ul></div>
+  <a class="btn sun top-book" href="book.html">Rezerwacja<b class="n" hidden></b></a>
+  <button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i></button>
+</header>
+<main id="main">
+<section class="booking" data-ink="d">
+  <h1 data-fit="92,34">Twój stolik</h1>
+  <div id="mine"></div>
+  <form id="book" novalidate>
+    <div class="book-l">
+      <fieldset class="where"><legend>Gdzie</legend><div><label><input type="radio" name="place" value="counter" checked><span><img src="../photos/counter.webp" alt=""><b>Przy barze</b><small>Blisko shakera, dla jednej lub dwóch osób</small></span></label><label><input type="radio" name="place" value="booth"><span><img src="../photos/booth.webp" alt=""><b>Loża</b><small>Żółta skóra, przygaszone światło, do pięciu osób</small></span></label><label><input type="radio" name="place" value="garden"><span><img src="../photos/gardenroom.webp" alt=""><b>Ogród zimowy</b><small>Pod roślinami, do ośmiu osób</small></span></label></div></fieldset>
+      <fieldset class="days"><legend>Dzień</legend><div id="days"></div></fieldset>
+      <fieldset class="chips"><legend>Godzina</legend><div id="times"></div></fieldset>
+      <div class="guests"><b id="gl">Goście</b><div class="count" role="group" aria-labelledby="gl"><button type="button" data-g="-1" aria-label="O jeden mniej">−</button><output id="g">2</output><button type="button" data-g="1" aria-label="O jeden więcej">+</button></div></div>
+    </div>
+    <div class="coaster"><img class="fruit c1" src="../cut/orange.webp" alt="" width="600" height="600"><div class="coaster-in">
+      <p id="sum" role="status"></p>
+      <div class="field"><label for="name">Imię</label><input id="name" name="name" autocomplete="name" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+      <div class="field"><label for="phone">Telefon</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+00 000 000 000" aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
+      <div id="saved"></div>
+      <button class="btn dark">Zarezerwuj</button></div></div>
+  </form>
+  <div id="ok" hidden></div>
+</section></main>
+<footer class="foot" data-ink="d">
+  <video src="../video/smoke.mp4" poster="../video/smoke.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <p class="foot-word" data-fit="92,52" aria-hidden="true">Na zdrowie</p>
+  <div class="foot-row"><div><h2>Godziny otwarcia</h2><p id="fh"></p></div><div><h2>Kontakt</h2><p>7 Lantern Street<br><a href="tel:+00000000000">+00 000 000 000</a></p></div><div class="foot-links"><a href="menu.html">Drinki</a><a href="book.html">Rezerwacja</a><a href="credits.html">Autorzy zdjęć</a></div></div>
+  <p class="foot-note">Alkohol podajemy tylko dorosłym. Pij odpowiedzialnie. Strona demonstracyjna. Bar, ceny i kontakty są zmyślone.</p>
+</footer>
+<div id="toast" role="status"></div>
+<script src="js/strings.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/pages.js"></script>
+</body>
+</html>

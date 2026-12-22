@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeste, cytrusowy bar koktajlowy</title>
+<meta name="description" content="Koktajle na świeżych cytrusach. Zobacz kartę, wybierz według smaku i zarezerwuj stolik.">
+<meta name="theme-color" content="#0d4a34">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="index">
+<div class="veil" aria-hidden="true"></div>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="top">
+  <a class="logo" href="index.html">Zeste</a>
+  <nav id="nav" aria-label="Zeste"><a href="menu.html">Drinki</a><a href="bar.html">Bar</a><a href="contact.html">Kontakt</a></nav>
+  <div class="lang"><button type="button" class="lang-btn" aria-expanded="false" aria-controls="langs" aria-label="Język: Polski">PL</button><ul id="langs"><li><a href="../en/index.html" lang="en" data-lang="en"><i></i>English</a></li><li><a href="../de/index.html" lang="de" data-lang="de"><i></i>Deutsch</a></li><li><a href="../fr/index.html" lang="fr" data-lang="fr"><i></i>Français</a></li><li><a href="../es/index.html" lang="es" data-lang="es"><i></i>Español</a></li><li><a href="../it/index.html" lang="it" data-lang="it"><i></i>Italiano</a></li><li><a href="../pl/index.html" lang="pl" data-lang="pl" aria-current="true"><i></i>Polski</a></li></ul></div>
+  <a class="btn sun top-book" href="book.html">Rezerwacja<b class="n" hidden></b></a>
+  <button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i></button>
+</header>
+<main id="main">
+<section class="hero" data-ink="d">
+  <h1><span class="hero-word" data-fit="94,74">Wieczór</span><span class="hero-sub">świeżo wyciśnięty</span></h1>
+  <img class="fruit f1" src="../cut/orange.webp" alt="" width="600" height="600"><img class="fruit f2" src="../cut/grapefruit.webp" alt="" width="600" height="600"><img class="fruit f3" src="../cut/lemon.webp" alt="" width="600" height="600"><img class="fruit f4" src="../cut/lime.webp" alt="" width="600" height="600">
+  <div class="hero-glass clip" aria-hidden="true"><img class="rim" src="../cut/rim.webp" alt="" width="2120" height="1440"></div>
+  <div class="hero-foot"><p>Cytrusy kroimy dopiero po zamówieniu. Od wtorku do niedzieli od 18.</p><div class="btns"><a class="btn sun" href="menu.html">Zobacz drinki</a><a class="btn ghost" href="book.html">Rezerwacja</a></div></div>
+</section>
+<section class="pour" data-ink="d">
+  <div class="pin">
+    <div class="step" data-step="1"><h2 data-fit="92,56">Lód</h2><p>Duży, przejrzysty i topi się powoli. Drink jest zimny i nie robi się wodnisty.</p></div><div class="step" data-step="2"><h2 data-fit="92,56">Pomarańcza</h2><p>Pokrojona przed minutą. Cały aromat siedzi w olejku ze skórki.</p></div><div class="step" data-step="3"><h2 data-fit="92,56">Fizz</h2><p>Wlewane na końcu i powoli, żeby bąbelki dotarły do stolika.</p></div>
+    <div class="pour-glass clip" aria-hidden="true"></div>
+    <canvas class="wave" aria-hidden="true"></canvas>
+  </div>
+</section>
+<section class="rail" data-ink="l">
+  <div class="pin">
+    <div class="rail-head"><h2><span class="w"><span>Dziś</span></span> <span class="w"><span>przy</span></span> <span class="w"><span>barze</span></span></h2><p>Czternaście drinków, w tym trzy bez alkoholu.</p><div class="arrows"><button type="button" data-r="-1" aria-label="Wstecz"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5.500l6.500 6.500-6.500 6.500"/></svg></button><button type="button" data-r="1" aria-label="Dalej"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5.500l6.500 6.500-6.500 6.500"/></svg></button></div></div>
+    <div class="track" tabindex="0" role="group" aria-label="Dziś przy barze"><div class="track-in" id="rail"></div></div>
+  </div>
+</section>
+<section class="dial" data-ink="l">
+  <h2><span class="w"><span>Na</span></span> <span class="w"><span>co</span></span> <span class="w"><span>masz</span></span> <span class="w"><span>ochotę?</span></span></h2>
+  <div class="dial-wheel" role="slider" tabindex="0" aria-label="Na co masz ochotę?" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1"><img src="../cut/orange.webp" alt="" draggable="false" width="602" height="602"><div class="dial-names"><button type="button" tabindex="-1" data-i="0" style="--i:0">Świeży</button><button type="button" tabindex="-1" data-i="1" style="--i:1">Kwaśny</button><button type="button" tabindex="-1" data-i="2" style="--i:2">Gorzki</button><button type="button" tabindex="-1" data-i="3" style="--i:3">Owocowy</button><button type="button" tabindex="-1" data-i="4" style="--i:4">Mocny</button><button type="button" tabindex="-1" data-i="5" style="--i:5">Dymny</button><button type="button" tabindex="-1" data-i="6" style="--i:6">Kawowy</button><button type="button" tabindex="-1" data-i="7" style="--i:7">Bez alkoholu</button></div></div>
+  <p class="dial-hint">Obróć pomarańczę</p>
+  <div class="dial-out" aria-live="polite"></div>
+</section>
+<section class="lens" data-ink="l">
+  <div class="pin">
+    <h2 class="lens-a"><span class="w"><span>Usiądź</span></span> <span class="w"><span>tam,</span></span> <span class="w"><span>gdzie</span></span> <span class="w"><span>się</span></span> <span class="w"><span>dzieje</span></span></h2>
+    <div class="lens-pic"><img src="../photos/bartender.webp" alt="" width="1800" height="1200"></div>
+    <img class="fruit l1" src="../cut/lemon.webp" alt="" width="600" height="600"><img class="fruit l2" src="../cut/lime.webp" alt="" width="600" height="600">
+    <div class="lens-b"><p>Bar to najlepsze miejsce w lokalu. Zapytaj, co jest w szkle, a wszystko opowiemy.</p><a class="btn sun" href="bar.html">Więcej o barze</a></div>
+  </div>
+</section>
+<section class="places" data-ink="d">
+  <h2><span class="w"><span>Trzy</span></span> <span class="w"><span>kąty,</span></span> <span class="w"><span>jeden</span></span> <span class="w"><span>bar</span></span></h2>
+  <div class="places-row"><a href="book.html?place=counter"><img src="../photos/counter.webp" alt="" loading="lazy"><span><b>Przy barze</b><small>Blisko shakera, dla jednej lub dwóch osób</small></span></a><a href="book.html?place=booth"><img src="../photos/booth.webp" alt="" loading="lazy"><span><b>Loża</b><small>Żółta skóra, przygaszone światło, do pięciu osób</small></span></a><a href="book.html?place=garden"><img src="../photos/gardenroom.webp" alt="" loading="lazy"><span><b>Ogród zimowy</b><small>Pod roślinami, do ośmiu osób</small></span></a></div>
+</section></main>
+<footer class="foot" data-ink="d">
+  <video src="../video/smoke.mp4" poster="../video/smoke.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <p class="foot-word" data-fit="92,52" aria-hidden="true">Na zdrowie</p>
+  <div class="foot-row"><div><h2>Godziny otwarcia</h2><p id="fh"></p></div><div><h2>Kontakt</h2><p>7 Lantern Street<br><a href="tel:+00000000000">+00 000 000 000</a></p></div><div class="foot-links"><a href="menu.html">Drinki</a><a href="book.html">Rezerwacja</a><a href="credits.html">Autorzy zdjęć</a></div></div>
+  <p class="foot-note">Alkohol podajemy tylko dorosłym. Pij odpowiedzialnie. Strona demonstracyjna. Bar, ceny i kontakty są zmyślone.</p>
+</footer>
+<div id="toast" role="status"></div>
+<script src="js/strings.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/pages.js"></script>
+</body>
+</html>
