@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tartas por encargo | Pastelería Mirabelle</title>
+<meta name="description" content="Describa su fiesta y le propondremos tarta y precio.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="custom">
+<header id="header"></header>
+<main id="main">
+<div class="title"><div class="wrap"><nav class="crumbs" aria-label="Ruta de navegación"><a href="index.html">Inicio</a><span>Tarta por encargo</span></nav><h1 data-split>Tarta por encargo</h1><p class="lead">Describa su fiesta. Le propondremos una idea y el precio antes de empezar.</p></div><div class="pies-hold" data-pies="6x4"></div><img class="float" data-speed="0.4" src="../cut/rasp-1.png" alt="" style="width:clamp(60px,8vw,120px);right:9%;top:38%"><img class="float" data-speed="0.25" src="../cut/mint-3.png" alt="" style="width:clamp(44px,5vw,78px);right:22%;top:16%"></div>
+<div class="wrap inner"><div class="two">
+  <form class="sheet" id="request" novalidate>
+    <fieldset class="block"><legend>Celebración</legend>
+      <div class="field"><label for="event">Motivo</label><select id="event" name="event" aria-describedby="event-err"><option value="">Elija</option><option>Cumpleaños</option><option>Fiesta infantil</option><option>Boda</option><option>Aniversario</option><option>Evento de empresa</option><option>Otro</option></select><p class="err" id="event-err"></p></div>
+      <div class="field"><label for="guests">Número de invitados</label><input id="guests" name="guests" type="number" min="1" max="300" inputmode="numeric" aria-describedby="guests-err"><p class="err" id="guests-err"></p></div>
+      <div class="field"><label for="date">Fecha</label><input id="date" name="date" type="date" aria-describedby="date-err date-hint"><p class="err" id="date-err"></p><p class="hint" id="date-hint"></p></div>
+      <div class="field full"><label for="comment">Cómo se la imagina</label><textarea id="comment" name="comment" maxlength="1000" placeholder="Color, sabor, dedicatoria, alergias"></textarea></div></fieldset>
+    <fieldset class="block"><legend>Contacto</legend>
+      <div class="field"><label for="name">Nombre</label><input id="name" name="name" autocomplete="name" aria-describedby="name-err"><p class="err" id="name-err"></p></div>
+      <div class="field"><label for="phone">Teléfono</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 123-45-67" aria-describedby="phone-err"><p class="err" id="phone-err"></p></div></fieldset>
+    <div><button class="btn" type="submit">Enviar solicitud</button><p class="err" id="send-err" role="alert"></p></div>
+  </form>
+  <aside><img src="../photos/party.jpg" alt="Tarta con glaseado rosa, fideos de azúcar y cerezas" style="border-radius:18px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 65%"><p class="muted" style="margin-top:16px">¿No quiere esperar? Hay tartas de fiesta <a class="link" href="catalog.html?cat=cakes">en el catálogo</a>.</p></aside>
+</div></div>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tramitar pedido | Pastelería Mirabelle</title>
+<meta name="description" content="Fecha, entrega y pago.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="checkout">
+<header id="header"></header>
+<main id="main">
+<div class="title"><div class="wrap"><nav class="crumbs" aria-label="Ruta de navegación"><a href="index.html">Inicio</a><span>Tramitar pedido</span></nav><h1 data-split>Tramitar pedido</h1><p class="lead">Pago a la entrega.</p></div><div class="pies-hold" data-pies="6x4"></div></div>
+<div class="wrap inner">
+  <div class="empty" id="none" hidden><p class="lead">El carrito está vacío, todavía no hay nada que pedir.</p><a class="btn" href="catalog.html">Ver catálogo</a></div>
+  <div class="two" id="both">
+  <form class="sheet" id="order" novalidate>
+    <fieldset class="block"><legend>Contacto</legend>
+      <div class="field"><label for="name">Nombre</label><input id="name" name="name" autocomplete="name" aria-describedby="name-err"><p class="err" id="name-err"></p></div>
+      <div class="field"><label for="phone">Teléfono</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 123-45-67" aria-describedby="phone-err"><p class="err" id="phone-err"></p></div></fieldset>
+    <fieldset class="block"><legend>Entrega o recogida</legend>
+      <div class="opts full" role="radiogroup" aria-label="Forma de entrega">
+        <label class="opt"><input type="radio" name="way" value="delivery" checked><span><b>Entrega</b><small id="way-price"></small></span></label>
+        <label class="opt"><input type="radio" name="way" value="pickup"><span><b>Recogida</b><small>gratis</small></span></label></div>
+      <div class="field full" id="address-box"><label for="address">Dirección</label><input id="address" name="address" autocomplete="street-address" placeholder="Calle, número, piso" aria-describedby="address-err"><p class="err" id="address-err"></p></div>
+      <div class="opts full" id="pickup-box" hidden role="radiogroup" aria-label="Pastelería"><div class="opts full" id="shops" style="grid-column:1/-1"></div></div>
+      <div class="field"><label for="date">Fecha</label><input id="date" name="date" type="date" aria-describedby="date-err date-hint"><p class="err" id="date-err"></p><p class="hint" id="date-hint"></p></div>
+      <div class="field"><label for="slot">Hora</label><select id="slot" name="slot"></select></div></fieldset>
+    <fieldset class="block"><legend>Pago</legend>
+      <div class="opts full" role="radiogroup" aria-label="Forma de pago">
+        <label class="opt"><input type="radio" name="pay" value="card" checked><span><b>Con tarjeta</b><small>a la entrega</small></span></label>
+        <label class="opt"><input type="radio" name="pay" value="cash"><span><b>En efectivo</b><small>a la entrega</small></span></label></div>
+      <div class="field full"><label for="comment">Comentario, si lo necesita</label><textarea id="comment" name="comment" maxlength="500" placeholder="Portero, planta, preferencias"></textarea></div></fieldset>
+    <div><button class="btn" type="submit">Hacer el pedido</button><p class="err" id="send-err" role="alert"></p></div>
+  </form>
+  <aside class="sum" id="sum" aria-live="polite"></aside></div>
+</div>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

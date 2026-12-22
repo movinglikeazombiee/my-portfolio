@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My portfolio</title>
 <meta name="description" content="Two online shops: a patisserie and an electrical store, each in six languages.">
-<link rel="icon" href="srez/icon.svg">
+<link rel="icon" href="mirabelle/icon.svg">
 <style>
-@font-face { font-family: Condensed; src: url(srez/fonts/condensed-latin.woff2); font-weight: 700 900; font-display: swap; }
-@font-face { font-family: Sans; src: url(srez/fonts/sans-latin.woff2); font-weight: 400 700; font-display: swap; }
-@font-face { font-family: Tektur; src: url(rubilnik/fonts/tektur-latin.woff2); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: Condensed; src: url(mirabelle/fonts/condensed-latin.woff2); font-weight: 700 900; font-display: swap; }
+@font-face { font-family: Sans; src: url(mirabelle/fonts/sans-latin.woff2); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: Tektur; src: url(volthaus/fonts/tektur-latin.woff2); font-weight: 400 900; font-display: swap; }
 * { box-sizing: border-box; margin: 0; }
 body { min-height: 100svh; display: grid; grid-template-rows: auto 1fr; font: 400 18px/1.5 Sans, system-ui, sans-serif; color: #16382b; }
 header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; padding: 14px clamp(18px, 4vw, 56px); }
@@ -52,17 +52,17 @@ main { display: grid; grid-template-columns: 1fr 1fr; }
   <div class="langs" role="group" aria-label="Language"></div>
 </header>
 <main>
-  <a class="site srez" href="srez/en/index.html" data-site="srez">
-    <h2>Srez</h2>
+  <a class="site srez" href="mirabelle/en/index.html" data-site="mirabelle">
+    <h2>Mirabelle</h2>
     <p data-t="srez">Patisserie: cakes and desserts with delivery, custom orders and a basket.</p>
     <span class="go" data-t="go">Open the site</span>
-    <img src="srez/cut/cake-top.jpg" alt="">
+    <img src="mirabelle/cut/cake-top.jpg" alt="">
   </a>
-  <a class="site rub" href="rubilnik/en/index.html" data-site="rubilnik">
-    <h2>Rubilnik</h2>
+  <a class="site rub" href="volthaus/en/index.html" data-site="volthaus">
+    <h2>Volthaus</h2>
     <p data-t="rub">Electrical shop: catalogue, cable calculator and distribution board builder.</p>
     <span class="go" data-t="go">Open the site</span>
-    <img src="rubilnik/cut/edison-big.png" alt="">
+    <img src="volthaus/cut/edison-big.png" alt="">
   </a>
 </main>
 <script>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Custom cakes | Mirabelle patisserie</title>
+<meta name="description" content="Tell us about your event and we will suggest a cake and a price.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="custom">
+<header id="header"></header>
+<main id="main">
+<div class="title"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>Custom cake</span></nav><h1 data-split>Custom cake</h1><p class="lead">Tell us about your event. We will suggest a cake and give you the price before we start.</p></div><div class="pies-hold" data-pies="6x4"></div><img class="float" data-speed="0.4" src="../cut/rasp-1.png" alt="" style="width:clamp(60px,8vw,120px);right:9%;top:38%"><img class="float" data-speed="0.25" src="../cut/mint-3.png" alt="" style="width:clamp(44px,5vw,78px);right:22%;top:16%"></div>
+<div class="wrap inner"><div class="two">
+  <form class="sheet" id="request" novalidate>
+    <fieldset class="block"><legend>Event</legend>
+      <div class="field"><label for="event">Occasion</label><select id="event" name="event" aria-describedby="event-err"><option value="">Choose</option><option>Birthday</option><option>Children’s party</option><option>Wedding</option><option>Anniversary</option><option>Company event</option><option>Other</option></select><p class="err" id="event-err"></p></div>
+      <div class="field"><label for="guests">Number of guests</label><input id="guests" name="guests" type="number" min="1" max="300" inputmode="numeric" aria-describedby="guests-err"><p class="err" id="guests-err"></p></div>
+      <div class="field"><label for="date">Date</label><input id="date" name="date" type="date" aria-describedby="date-err date-hint"><p class="err" id="date-err"></p><p class="hint" id="date-hint"></p></div>
+      <div class="field full"><label for="comment">How do you picture it</label><textarea id="comment" name="comment" maxlength="1000" placeholder="Colour, flavour, inscription, allergies"></textarea></div></fieldset>
+    <fieldset class="block"><legend>Contact</legend>
+      <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" aria-describedby="name-err"><p class="err" id="name-err"></p></div>
+      <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 123-45-67" aria-describedby="phone-err"><p class="err" id="phone-err"></p></div></fieldset>
+    <div><button class="btn" type="submit">Send request</button><p class="err" id="send-err" role="alert"></p></div>
+  </form>
+  <aside><img src="../photos/party.jpg" alt="Cake with pink drips, sprinkles and cherries" style="border-radius:18px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 65%"><p class="muted" style="margin-top:16px">Do not want to wait? Our ready-made party cakes are <a class="link" href="catalog.html?cat=cakes">in the catalogue</a>.</p></aside>
+</div></div>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

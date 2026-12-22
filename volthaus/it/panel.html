@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quadro elettrico online | Volthaus</title>
+<meta name="description" content="Indicate le utenze e ottenete interruttori, differenziali e quadro con prezzo.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="panel">
+<header id="header"></header>
+<main id="main">
+<section class="wrap head"><h1>Componi quadro</h1><p class="lead">Indicate quante linee servono nel quadro monofase a 230 V. Gli apparecchi si dispongono sulla guida e il set va subito nel carrello.</p></section>
+<section class="wrap body build">
+  <div>
+    <fieldset class="group" id="mains"><legend>Interruttore generale, secondo contratto</legend><div class="chips"><label class="chip"><input type="radio" name="main" value="25"><span>25 A, fino a 5,7 kW</span></label><label class="chip"><input type="radio" name="main" value="32"><span>32 A, fino a 7,4 kW</span></label><label class="chip"><input type="radio" name="main" value="40" checked><span>40 A, fino a 9,2 kW</span></label><label class="chip"><input type="radio" name="main" value="50"><span>50 A, fino a 11,5 kW</span></label><label class="chip"><input type="radio" name="main" value="63"><span>63 A, fino a 14,5 kW</span></label></div></fieldset>
+    <div class="loads" id="loads"></div>
+  </div>
+  <aside><div class="rail-box" id="rails" aria-hidden="true"></div><div id="panel-sum" style="margin-top:18px" aria-live="polite"></div><p class="err" id="panel-warn"></p><button class="btn" id="buy-panel" style="width:100%;margin-top:18px">Aggiungi il set</button>
+  <div class="note"><b>Selezione indicativa.</b> Lo schema va approvato da un elettricista: corto circuito, selettività, terra, cavo d’ingresso e norme nazionali. Lavorare nel quadro solo senza tensione.</div></aside>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/panel.js"></script>
+</body>
+</html>

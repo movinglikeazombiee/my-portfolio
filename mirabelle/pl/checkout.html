@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zamówienie | Cukiernia Mirabelle</title>
+<meta name="description" content="Termin, dostawa i płatność.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="checkout">
+<header id="header"></header>
+<main id="main">
+<div class="title"><div class="wrap"><nav class="crumbs" aria-label="Ścieżka"><a href="index.html">Strona główna</a><span>Zamówienie</span></nav><h1 data-split>Zamówienie</h1><p class="lead">Płatność przy odbiorze.</p></div><div class="pies-hold" data-pies="6x4"></div></div>
+<div class="wrap inner">
+  <div class="empty" id="none" hidden><p class="lead">Koszyk jest pusty, nie ma jeszcze czego zamówić.</p><a class="btn" href="catalog.html">Otwórz katalog</a></div>
+  <div class="two" id="both">
+  <form class="sheet" id="order" novalidate>
+    <fieldset class="block"><legend>Kontakt</legend>
+      <div class="field"><label for="name">Imię</label><input id="name" name="name" autocomplete="name" aria-describedby="name-err"><p class="err" id="name-err"></p></div>
+      <div class="field"><label for="phone">Telefon</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 123-45-67" aria-describedby="phone-err"><p class="err" id="phone-err"></p></div></fieldset>
+    <fieldset class="block"><legend>Dostawa lub odbiór</legend>
+      <div class="opts full" role="radiogroup" aria-label="Sposób odbioru">
+        <label class="opt"><input type="radio" name="way" value="delivery" checked><span><b>Dostawa</b><small id="way-price"></small></span></label>
+        <label class="opt"><input type="radio" name="way" value="pickup"><span><b>Odbiór osobisty</b><small>bezpłatnie</small></span></label></div>
+      <div class="field full" id="address-box"><label for="address">Adres</label><input id="address" name="address" autocomplete="street-address" placeholder="Ulica, dom, mieszkanie" aria-describedby="address-err"><p class="err" id="address-err"></p></div>
+      <div class="opts full" id="pickup-box" hidden role="radiogroup" aria-label="Cukiernia"><div class="opts full" id="shops" style="grid-column:1/-1"></div></div>
+      <div class="field"><label for="date">Data</label><input id="date" name="date" type="date" aria-describedby="date-err date-hint"><p class="err" id="date-err"></p><p class="hint" id="date-hint"></p></div>
+      <div class="field"><label for="slot">Godzina</label><select id="slot" name="slot"></select></div></fieldset>
+    <fieldset class="block"><legend>Płatność</legend>
+      <div class="opts full" role="radiogroup" aria-label="Sposób płatności">
+        <label class="opt"><input type="radio" name="pay" value="card" checked><span><b>Kartą</b><small>przy odbiorze</small></span></label>
+        <label class="opt"><input type="radio" name="pay" value="cash"><span><b>Gotówką</b><small>przy odbiorze</small></span></label></div>
+      <div class="field full"><label for="comment">Komentarz, jeśli potrzebny</label><textarea id="comment" name="comment" maxlength="500" placeholder="Domofon, piętro, życzenia"></textarea></div></fieldset>
+    <div><button class="btn" type="submit">Złóż zamówienie</button><p class="err" id="send-err" role="alert"></p></div>
+  </form>
+  <aside class="sum" id="sum" aria-live="polite"></aside></div>
+</div>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

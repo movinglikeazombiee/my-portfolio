@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kasse | Volthaus</title>
+<meta name="description" content="Lieferung, Abholung und Zahlung.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="checkout">
+<header id="header"></header>
+<main id="main">
+<section class="wrap head body"><h1>Kasse</h1>
+  <div class="empty" id="none" hidden><h2>Ihr Warenkorb ist leer</h2><p>Legen Sie Artikel hinein, dann erscheint hier das Formular.</p><a class="btn" href="catalog.html">Zum Katalog</a></div>
+  <div class="two-col" id="both" style="margin-top:34px">
+    <form class="form" id="order" novalidate>
+      <h2>Empfänger</h2>
+      <div class="pair"><div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" aria-describedby="name-err"><p class="err" id="name-err"></p></div>
+      <div class="field"><label for="phone">Telefon</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 900 123-45-67" aria-describedby="phone-err"><p class="err" id="phone-err"></p></div></div>
+      <h2>Übergabe</h2>
+      <fieldset class="opts" aria-label="Art der Übergabe"><label class="opt"><input type="radio" name="way" value="delivery" checked><span><b>Lieferung</b><small id="way-price"></small></span></label><label class="opt"><input type="radio" name="way" value="pickup"><span><b>Abholung</b><small>Kostenlos</small></span></label></fieldset>
+      <div class="field" id="address-box"><label for="address">Adresse</label><input id="address" name="address" autocomplete="street-address" placeholder="Straße, Hausnummer, Wohnung" aria-describedby="address-err"><p class="err" id="address-err"></p></div>
+      <fieldset class="opts" id="pickup-box" aria-label="Abholort" hidden><div class="opts" id="shops" style="margin:0"></div></fieldset>
+      <div class="pair"><div class="field"><label for="date">Datum</label><input id="date" name="date" type="date" aria-describedby="date-err date-hint"><p class="err" id="date-err"></p><p class="hint" id="date-hint"></p></div>
+      <div class="field"><label for="slot">Uhrzeit</label><select id="slot" name="slot"></select></div></div>
+      <h2>Bezahlung</h2>
+      <fieldset class="opts" aria-label="Zahlung"><label class="opt"><input type="radio" name="pay" value="card" checked><span><b>Mit Karte</b><small>Bei Erhalt</small></span></label><label class="opt"><input type="radio" name="pay" value="cash"><span><b>Bar</b><small>Bei Erhalt</small></span></label><label class="opt"><input type="radio" name="pay" value="invoice"><span><b>Auf Rechnung</b><small>Für Unternehmen</small></span></label></fieldset>
+      <div class="pair" id="company-box" hidden><div class="field"><label for="company">Unternehmen</label><input id="company" name="company" autocomplete="organization" aria-describedby="company-err"><p class="err" id="company-err"></p></div>
+      <div class="field"><label for="inn">USt-IdNr.</label><input id="inn" name="inn" autocapitalize="characters" maxlength="16" aria-describedby="inn-err"><p class="err" id="inn-err"></p></div></div>
+      <div class="field"><label for="comment">Kommentar</label><textarea id="comment" name="comment" placeholder="Eingang, Etage, Kabelzuschnitt"></textarea></div>
+      <button class="btn" type="submit">Bestellung senden</button><p class="err" id="send-err" role="alert"></p>
+    </form>
+    <aside class="sum" id="sum"></aside>
+  </div>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

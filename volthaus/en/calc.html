@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cable size and breaker calculator | Volthaus</title>
+<meta name="description" content="Copper cable size and breaker rating by power, length and installation method.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="calc">
+<header id="header"></header>
+<main id="main">
+<section class="wrap head"><h1>Cable calculator</h1><p class="lead">Tell us what you are connecting and how the line runs. We will show the copper size, breaker and voltage drop.</p></section>
+<section class="wrap body">
+  <div class="calc">
+    <form id="calc-form">
+      <fieldset class="group"><legend>What are you connecting</legend><div class="chips"><label class="chip"><input type="radio" name="line" value="light"><span>Lighting</span></label><label class="chip"><input type="radio" name="line" value="socket"><span>Sockets</span></label><label class="chip"><input type="radio" name="line" value="stove" checked><span>Cooker</span></label><label class="chip"><input type="radio" name="line" value="single"><span>Single appliance</span></label></div></fieldset>
+      <label class="range"><span>Power <output id="kw-out"></output></span><input name="kw" type="range" min="0.5" max="30" step="0.5" value="7"></label>
+      <label class="range"><span>Line length <output id="len-out"></output></span><input name="len" type="range" min="1" max="150" step="1" value="15"></label>
+      <fieldset class="group"><legend>Supply</legend><div class="chips"><label class="chip"><input type="radio" name="phases" value="1" checked><span>230 V, single phase</span></label><label class="chip"><input type="radio" name="phases" value="3"><span>400 V, three phase</span></label></div></fieldset>
+      <fieldset class="group"><legend>How it is installed</legend><div class="chips"><label class="chip"><input type="radio" name="way" value="C" checked><span>On the wall or under plaster</span></label><label class="chip"><input type="radio" name="way" value="B2"><span>In conduit or trunking</span></label><label class="chip"><input type="radio" name="way" value="A2"><span>In conduit inside an insulated wall</span></label></div></fieldset>
+      <fieldset class="group"><legend>Temperature around the cable</legend><div class="chips"><label class="chip"><input type="radio" name="temp" value="25"><span>up to 25 °C</span></label><label class="chip"><input type="radio" name="temp" value="30" checked><span>30 °C</span></label><label class="chip"><input type="radio" name="temp" value="35"><span>35 °C</span></label><label class="chip"><input type="radio" name="temp" value="40"><span>40 °C</span></label><label class="chip"><input type="radio" name="temp" value="45"><span>45 °C</span></label></div></fieldset>
+    </form>
+    <div class="result dark"><div class="core" id="core"></div><div id="answer" aria-live="polite"></div></div>
+  </div>
+  <div class="note"><b>This is a preliminary estimate.</b> It does not replace a design or an electrician: it ignores bundled cables, inrush currents and the fault current at the end of the line. The final decision belongs to a specialist who has seen the site.</div>
+  <h2 class="sub">How we calculate</h2>
+  <div class="how"><p>Current: power divided by voltage and power factor, 1 for a cooker and 0.95 for everything else. For three phases also by √3.</p><p>Breaker: the nearest rating not below the design current. No more than 10 A for lighting and 16 A for sockets.</p><p>Cable: its temperature-corrected capacity must not be below the breaker rating. Tables B.52.2, B.52.4 and B.52.14 of IEC 60364-5-52, copper with PVC insulation.</p><p>Voltage drop: annex G of the same standard, no more than 3% for lighting and 5% for the rest. Smallest sizes used here: lighting 1.5 mm², sockets 2.5 mm², cooker 6 mm². Local rules may be stricter.</p></div>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/calc-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catalogue | Volthaus</title>
+<meta name="description" content="Electrical supplies with filters by current, cross-section, protection rating and more.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="catalog">
+<header id="header"></header>
+<main id="main">
+<section class="wrap head"><h1 id="title">Catalogue</h1><p class="lead" id="intro"></p><nav class="sections" id="tiles" aria-label="Sections"></nav></section>
+<section class="wrap body shop">
+  <aside><button class="btn small ghost filter-btn" id="filter-btn" aria-expanded="false" aria-controls="filters">Filters</button>
+    <form class="filters" id="filters" aria-label="Filters"><div id="facets"></div><button type="button" class="link" id="reset" data-reset hidden>Reset filters</button></form></aside>
+  <div>
+    <div class="shop-top"><p id="found" role="status"></p><label>Sort by <select id="sort"><option value="popular">most popular</option><option value="cheap">lowest price</option><option value="dear">highest price</option><option value="name">name</option></select></label></div>
+    <div class="grid two" id="list"></div><div class="empty" id="none" hidden></div>
+  </div>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>

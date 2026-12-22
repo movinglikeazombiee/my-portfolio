@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Distribution board builder | Volthaus</title>
+<meta name="description" content="Tick your appliances and get breakers, RCDs and an enclosure with a price.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="panel">
+<header id="header"></header>
+<main id="main">
+<section class="wrap head"><h1>Board builder</h1><p class="lead">Choose how many circuits your single-phase 230 V board needs. The devices line up on the rail and the set goes straight to your basket.</p></section>
+<section class="wrap body build">
+  <div>
+    <fieldset class="group" id="mains"><legend>Main breaker, by contracted power</legend><div class="chips"><label class="chip"><input type="radio" name="main" value="25"><span>25 A, up to 5.7 kW</span></label><label class="chip"><input type="radio" name="main" value="32"><span>32 A, up to 7.4 kW</span></label><label class="chip"><input type="radio" name="main" value="40" checked><span>40 A, up to 9.2 kW</span></label><label class="chip"><input type="radio" name="main" value="50"><span>50 A, up to 11.5 kW</span></label><label class="chip"><input type="radio" name="main" value="63"><span>63 A, up to 14.5 kW</span></label></div></fieldset>
+    <div class="loads" id="loads"></div>
+  </div>
+  <aside><div class="rail-box" id="rails" aria-hidden="true"></div><div id="panel-sum" style="margin-top:18px" aria-live="polite"></div><p class="err" id="panel-warn"></p><button class="btn" id="buy-panel" style="width:100%;margin-top:18px">Add set to basket</button>
+  <div class="note"><b>This is a preliminary set.</b> An electrician must approve the board layout: fault current, selectivity, earthing, the supply cable and local rules. Work inside the board only with the power off.</div></aside>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/panel.js"></script>
+</body>
+</html>

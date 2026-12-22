@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volthaus</title>
+<link rel="icon" href="icon.svg">
+<script>
+var langs = ["en","de","fr","es","it","pl"], saved = null;
+try { saved = localStorage.getItem("lang"); } catch (e) {}
+var want = [saved].concat(navigator.languages || []).map(function (x) { return String(x || "").slice(0, 2); }).filter(function (x) { return langs.indexOf(x) >= 0; })[0] || "en";
+location.replace(want + "/index.html");
+</script>
+</head>
+<body>
+<p><a href="en/index.html" lang="en">English</a></p>
+<p><a href="de/index.html" lang="de">Deutsch</a></p>
+<p><a href="fr/index.html" lang="fr">Français</a></p>
+<p><a href="es/index.html" lang="es">Español</a></p>
+<p><a href="it/index.html" lang="it">Italiano</a></p>
+<p><a href="pl/index.html" lang="pl">Polski</a></p>
+</body>
+</html>

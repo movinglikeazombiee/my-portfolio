@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My portfolio</title>
+<script>
+// Old links keep working after the shops were renamed
+var u = location.pathname.replace("/srez", "/mirabelle").replace("/rubilnik", "/volthaus");
+location.replace(u !== location.pathname ? u + location.search + location.hash : "/my-portfolio/");
+</script>
+</head>
+<body><p><a href="/my-portfolio/">My portfolio</a></p></body>
+</html>

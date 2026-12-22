@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cálculo de sección de cable y automático | Volthaus</title>
+<meta name="description" content="Sección de cobre y calibre del automático según potencia, longitud e instalación.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="calc">
+<header id="header"></header>
+<main id="main">
+<section class="wrap head"><h1>Cálculo de cable</h1><p class="lead">Indique qué conecta y cómo va la línea. Mostramos la sección, el automático y la caída de tensión.</p></section>
+<section class="wrap body">
+  <div class="calc">
+    <form id="calc-form">
+      <fieldset class="group"><legend>Qué conecta</legend><div class="chips"><label class="chip"><input type="radio" name="line" value="light"><span>Iluminación</span></label><label class="chip"><input type="radio" name="line" value="socket"><span>Enchufes</span></label><label class="chip"><input type="radio" name="line" value="stove" checked><span>Cocina</span></label><label class="chip"><input type="radio" name="line" value="single"><span>Aparato único</span></label></div></fieldset>
+      <label class="range"><span>Potencia <output id="kw-out"></output></span><input name="kw" type="range" min="0.5" max="30" step="0.5" value="7"></label>
+      <label class="range"><span>Longitud de línea <output id="len-out"></output></span><input name="len" type="range" min="1" max="150" step="1" value="15"></label>
+      <fieldset class="group"><legend>Red</legend><div class="chips"><label class="chip"><input type="radio" name="phases" value="1" checked><span>230 V, monofásica</span></label><label class="chip"><input type="radio" name="phases" value="3"><span>400 V, trifásica</span></label></div></fieldset>
+      <fieldset class="group"><legend>Cómo se instala</legend><div class="chips"><label class="chip"><input type="radio" name="way" value="C" checked><span>En pared o bajo yeso</span></label><label class="chip"><input type="radio" name="way" value="B2"><span>En tubo o canaleta</span></label><label class="chip"><input type="radio" name="way" value="A2"><span>En tubo dentro de pared aislada</span></label></div></fieldset>
+      <fieldset class="group"><legend>Temperatura junto al cable</legend><div class="chips"><label class="chip"><input type="radio" name="temp" value="25"><span>hasta 25 °C</span></label><label class="chip"><input type="radio" name="temp" value="30" checked><span>30 °C</span></label><label class="chip"><input type="radio" name="temp" value="35"><span>35 °C</span></label><label class="chip"><input type="radio" name="temp" value="40"><span>40 °C</span></label><label class="chip"><input type="radio" name="temp" value="45"><span>45 °C</span></label></div></fieldset>
+    </form>
+    <div class="result dark"><div class="core" id="core"></div><div id="answer" aria-live="polite"></div></div>
+  </div>
+  <div class="note"><b>Cálculo orientativo.</b> No sustituye a un proyecto ni a un electricista: no tiene en cuenta cables agrupados, corrientes de arranque ni el cortocircuito al final de la línea. Decide un profesional que haya visto la instalación.</div>
+  <h2 class="sub">Cómo calculamos</h2>
+  <div class="how"><p>Corriente: potencia dividida por la tensión y el factor de potencia, 1 para la cocina y 0,95 para el resto. En trifásica, también por √3.</p><p>Automático: el primer calibre no inferior a la corriente calculada. Máximo 10 A para luz y 16 A para enchufes.</p><p>Cable: la corriente admisible corregida por temperatura no debe ser inferior al calibre. Tablas B.52.2, B.52.4 y B.52.14 de IEC 60364-5-52, cobre con aislamiento de PVC.</p><p>Caída de tensión: anexo G de la misma norma, máximo 3 % para luz y 5 % para el resto. Secciones mínimas usadas: luz 1,5 mm², enchufes 2,5 mm², cocina 6 mm². Las normas nacionales pueden ser más estrictas.</p></div>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/calc-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Volthaus, material eléctrico: automáticos, enchufes, cable, luz</title>
+<meta name="description" content="Material eléctrico para casa: automáticos y cuadros, enchufes, cable, luz, herramientas. Cálculo de cable y cuadro en línea.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="home">
+<header id="header"></header>
+<main id="main">
+<section id="hero" class="hero" data-on="false">
+  <div class="flood" aria-hidden="true"></div>
+  <img class="bit b1" data-speed="0.45" src="../cut/wago.png" alt="">
+  <img class="bit b2" data-speed="-0.18" src="../cut/wire.png" alt="">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1 data-split>Hágase la corriente</h1>
+      <p class="lead">Enchufes, automáticos, cable y luz para casa. Le ayudamos a calcular la línea, preparamos el cuadro y entregamos mañana.</p>
+      <div class="hero-act">
+        <button id="lever" class="lever" role="switch" aria-checked="false" aria-label="Interruptor: luz en la pantalla"><span class="base"><i></i><i></i><span class="arm"></span></span><span class="state"><b>On</b><b>Off</b></span></button>
+        <a class="btn night" href="catalog.html">Ver catálogo</a>
+      </div>
+    </div>
+  </div>
+  <div class="bulb" data-speed="0.1"><span class="cord"></span><span class="glow"></span><img src="../cut/edison-big.png" width="869" height="1200" alt="Bombilla Edison de vidrio ámbar con filamento largo" fetchpriority="high"></div>
+</section>
+
+<section class="kinds">
+  <svg class="cable" data-wire viewBox="0 0 1440 1500" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1060 0V130Q1060 230 960 230H820Q700 230 700 340V600Q700 700 800 700H1290Q1390 700 1390 800V1010Q1390 1110 1290 1110H700Q590 1110 590 1210V1500"/></svg>
+  <div class="wrap">
+    <h2 data-split>Qué busca hoy</h2>
+    <div class="tiles">
+      <a class="tile w7 arc" href="catalog.html?cat=breakers" data-in><h3>Automáticos<br>y cuadros</h3><span data-count="breakers"></span><img data-speed="0.07" src="../cut/breaker-3p.png" alt="" style="height:118%;right:5%;top:-24%"></a>
+      <a class="tile w5 lamp" href="catalog.html?cat=sockets" data-in><h3>Enchufes e<br>interruptores</h3><span data-count="sockets"></span><img data-speed="0.12" src="../cut/switch-brass.png" alt="" style="height:92%;right:-7%;top:20%"></a>
+      <a class="tile w5 plastic" href="catalog.html?cat=tools" data-in><h3>Herramientas</h3><span data-count="tools"></span><img data-speed="0.1" src="../cut/combi.png" alt="" style="height:88%;right:-5%;top:20%"></a>
+      <a class="tile w7 dark" href="catalog.html?cat=light" data-in><h3>Iluminación</h3><span data-count="light"></span><img data-speed="0.06" src="../cut/spot.png" alt="" style="height:104%;right:4%;top:-14%"></a>
+      <a class="tile w7 plastic" href="catalog.html?cat=cable" data-in><h3>Cable<br>y montaje</h3><span data-count="cable"></span><img data-speed="0.09" src="../cut/wago.png" alt="" style="height:104%;right:6%;top:-16%"></a>
+      <a class="tile w5 dark" href="catalog.html?cat=smart" data-in><h3>Casa inteligente</h3><span data-count="smart"></span><img data-speed="0.05" src="../cut/thermo.png" alt="" style="height:74%;right:6%;top:34%"></a>
+    </div>
+  </div>
+</section>
+
+<section class="quick arc">
+  <div class="wrap">
+    <div class="quick-text">
+      <h2 data-split>Qué cable aguanta</h2>
+      <p class="lead">Mueva el control: mostramos sección y automático para una línea propia de 230 V y 15 metros.</p>
+      <label class="range"><span>Potencia del aparato <output id="q-kw"></output></span><input id="quick" type="range" min="0.5" max="14" step="0.5" value="7"></label>
+      <a class="btn yellow" href="calc.html">Cálculo exacto</a>
+      <p class="tiny">Cálculo orientativo según IEC 60364-5-52.</p>
+    </div>
+    <div class="quick-num" aria-live="polite">
+      <div><span>Cable</span><b id="q-cable"></b></div>
+      <div><span>Automático</span><b id="q-breaker"></b></div>
+    </div>
+    <img class="quick-pic" data-speed="0.16" src="../cut/breaker-2p.png" alt="" loading="lazy">
+  </div>
+</section>
+
+<section class="plastic pop">
+  <div class="wrap"><h2 data-split>Los más vendidos</h2><div class="grid two" id="popular"></div>
+  <p style="margin-top:54px"><a class="btn" href="catalog.html">Todo el catálogo</a></p></div>
+</section>
+
+<section class="dark shield">
+  <div class="wrap"><h2 data-split>Su cuadro en un minuto</h2>
+    <p class="lead">Marque lo que hay en casa: luz, enchufes, cocina, termo. Elegimos automáticos, diferenciales y caja, los mostramos en el carril y calculamos el precio.</p>
+    <a class="btn yellow" href="panel.html">Montar cuadro</a></div>
+  <div class="din" aria-hidden="true"><img src="../cut/breaker-2p.png" alt="" loading="lazy"><img src="../cut/breaker-1p.png" alt="" loading="lazy"><img src="../cut/breaker-big.png" alt="" loading="lazy"><img src="../cut/rcd-2p.png" alt="" loading="lazy"><img src="../cut/breaker-1p.png" alt="" loading="lazy"><img src="../cut/rcbo.png" alt="" loading="lazy"><img src="../cut/din-socket.png" alt="" loading="lazy"><img src="../cut/breaker-3p.png" alt="" loading="lazy"></div>
+</section>
+
+<section class="room">
+  <div class="room-pic"><img data-speed="-0.08" src="../photos/kitchen.jpg" alt="Cocina salón con lámparas colgantes y luz de techo" loading="lazy"></div>
+  <div class="wrap"><div class="room-text lamp">
+    <h2 data-split>De la acometida a la última bombilla</h2>
+    <ul><li><b>Cable cortado desde un metro</b>Justo lo que necesita la línea.</li><li><b>Entrega al día siguiente</b>En la ciudad, si pide antes de las <span data-shop="late"></span>.</li><li><b>¿No le sirve? Lo cambiamos</b>14 días para devolver productos sin abrir.</li></ul>
+    <a class="btn night" href="delivery.html">Entrega y pago</a></div></div>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/calc-page.js"></script>
+<script src="js/home.js"></script>
+<script src="js/info.js"></script>
+</body>
+</html>

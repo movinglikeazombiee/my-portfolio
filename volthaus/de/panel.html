@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Verteiler online planen | Volthaus</title>
+<meta name="description" content="Verbraucher angeben und Automaten, FI und Gehäuse mit Preis erhalten.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="panel">
+<header id="header"></header>
+<main id="main">
+<section class="wrap head"><h1>Verteilerplaner</h1><p class="lead">Wählen Sie, wie viele Stromkreise der einphasige 230-V-Verteiler braucht. Die Geräte erscheinen auf der Schiene, das Set geht direkt in den Warenkorb.</p></section>
+<section class="wrap body build">
+  <div>
+    <fieldset class="group" id="mains"><legend>Hauptschalter nach Anschlussleistung</legend><div class="chips"><label class="chip"><input type="radio" name="main" value="25"><span>25 A, bis 5,7 kW</span></label><label class="chip"><input type="radio" name="main" value="32"><span>32 A, bis 7,4 kW</span></label><label class="chip"><input type="radio" name="main" value="40" checked><span>40 A, bis 9,2 kW</span></label><label class="chip"><input type="radio" name="main" value="50"><span>50 A, bis 11,5 kW</span></label><label class="chip"><input type="radio" name="main" value="63"><span>63 A, bis 14,5 kW</span></label></div></fieldset>
+    <div class="loads" id="loads"></div>
+  </div>
+  <aside><div class="rail-box" id="rails" aria-hidden="true"></div><div id="panel-sum" style="margin-top:18px" aria-live="polite"></div><p class="err" id="panel-warn"></p><button class="btn" id="buy-panel" style="width:100%;margin-top:18px">Set in den Warenkorb</button>
+  <div class="note"><b>Das ist ein vorläufiges Set.</b> Eine Elektrofachkraft muss den Aufbau freigeben: Kurzschlussstrom, Selektivität, Erdung, Zuleitung und nationale Regeln. Arbeiten im Verteiler nur spannungsfrei.</div></aside>
+</section>
+</main>
+<footer id="footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/panel.js"></script>
+</body>
+</html>
